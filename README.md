@@ -95,7 +95,7 @@ Built core DAX measures to track revenue, order efficiency, and customer perform
 
 ### 1. Sales Analytics Power BI Dashboard
 
-![Sales Analytics Dashboard](screenshots/dashboard.png)
+![Sales Analytics Dashboard](screenshots/Dashboard.png)
 
 ### 2. Fabric Data Ingestion Pipeline (`PL_Ingest_Sales`)
 
